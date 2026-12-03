@@ -2,7 +2,7 @@
 
 DISCLAIMER: This feature is provided on an “as is” basis, subject to all
 applicable terms set forth in the
-[Meta Platform Technologies SDK License Agreement](https://developers.meta.com/horizon/licenses/).
+[Meta Platform Technologies SDK License Agreement](https://developers.meta.com/vr/licenses/).
 
 ## **What is Virtual Camera Publisher?**
 
@@ -58,9 +58,9 @@ Follow the instructions here:
 
 Add these lines to your AndroidManifest.xml file. Note: if you do not have one
 already, you can follow the instructions
-[here](https://developers.meta.com/horizon/documentation/unity/unity-android-manifest/)
+[here](https://developers.meta.com/vr/documentation/unity/unity-android-manifest/)
 to create one (requires Meta XR Core SDK to be
-[installed](https://developers.meta.com/horizon/documentation/unity/unity-project-setup#import-the-meta-xr-core-sdk)).
+[installed](https://developers.meta.com/vr/documentation/unity/unity-project-setup#import-the-meta-xr-core-sdk)).
 
 Then add these lines to your AndroidManifest.xml file
 
